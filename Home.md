@@ -1,4 +1,4 @@
-### GENERAL INFORMATION:
+# GENERAL INFORMATION:
 This project is open source and can be found at: https://github.com/customjack/Minecraft_FreeRPG_1.16
 
 ## ABILITIES:
@@ -24,8 +24,8 @@ In addition, your passive skills (dyes) increase by 1 level every level up
 ## GAINING EXPERIENCE:
 By default, the experience required to level up each skill increases each level until level 1000. After level 1000, each additional level requires 20000 experience. By default there is no level cap.
 
-# Digging - Breaking blocks (like dirt and sand) with a shovel
-# Woodcutting
+### Digging - Breaking blocks (like dirt and sand) with a shovel
+### Woodcutting
 Cutting down trees and mushrooms, breaking leaves
 Mining
 Mining ores, stones, obsidian, etc.
