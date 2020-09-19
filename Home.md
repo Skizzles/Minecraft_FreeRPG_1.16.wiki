@@ -25,33 +25,19 @@ In addition, your passive skills (dyes) increase by 1 level every level up
 By default, the experience required to level up each skill increases each level until level 1000. After level 1000, each additional level requires 20000 experience. By default there is no level cap.
 
 ### Digging - Breaking blocks (like dirt and sand) with a shovel
-### Woodcutting
-Cutting down trees and mushrooms, breaking leaves
-Mining
-Mining ores, stones, obsidian, etc.
-Farming
-Breaking crops, killing passive animals, breeding animals, using a composter, etc.
-Fishing
-Fishing using a fishing rod, killing fish
-Archery
-Shooting entities, killing entities with a bow
-Beast Mastery
-Taming animals, riding horses, fighting with dogs
-Swordsmanship
-Fighting with swords, killing entities with swords
-Defense
-Taking damage, killing entities, crafting armor
-Axe Mastery
-Fighting with axes, killing entities with axes
-Repair
-Repairing items by right clicking an iron block, salvaging items by sneak-right clicking a gold block
-Agility
-Sprinting around, taking fall damage
-Alchemy
-Brewing potions, drinking/using potions
-Smelting
-Smelting items in a furnaces, blast furnace, smoker, etc.
-Enchanting
-Enchanting items, getting minecraft XP naturally
+### Woodcutting - Cutting down trees and mushrooms, breaking leaves
+### Mining - Mining ores, stones, obsidian, etc.
+### Farming - Breaking crops, killing passive animals, breeding animals, using a composter, etc.
+### Fishing - Fishing using a fishing rod, killing fish
+### Archery - Shooting entities, killing entities with a bow
+### Beast Mastery - Taming animals, riding horses, fighting with dogs
+### Swordsmanship - Fighting with swords, killing entities with swords
+### Defense - Taking damage, killing entities, crafting armor
+### Axe Mastery - Fighting with axes, killing entities with axes
+### Repair - Repairing items by right clicking an iron block, salvaging items by sneak-right clicking a gold block
+### Agility - Sprinting around, taking fall damage
+### Alchemy - Brewing potions, drinking/using potions
+### Smelting - Smelting items in a furnaces, blast furnace, smoker, etc.
+### Enchanting - Enchanting items, getting minecraft XP naturally
 
 †Once a skill tree is complete, any skill token earned increases your passive tokens instead. By default, the increase is +50 passive tokens per skill token.
